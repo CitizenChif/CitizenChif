@@ -1,5 +1,10 @@
 ## Hi there 👋
+<p align="center">
+  <img src="banner.png" width="100%" alt="banner"/>
+</p>
 
+<h2 align="center">Hey, I'm YOUR_NAME</h2>
+<p align="center">Full Stack Developer ⚡ | API Builder 🧰 | Geek by choice 🧙‍♂️</p>
 <!--
 **CitizenChif/CitizenChif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
